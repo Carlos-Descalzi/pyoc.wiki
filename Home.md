@@ -16,6 +16,8 @@ class Sample:
 In this case, all objects of the expected type will be set in a list, including subclasses
 
 ```python
+from typing import List
+
 class Subtype1(ReferencedObj):
     pass
 class Subtype2(ReferencedObj):
@@ -29,6 +31,8 @@ class Sample:
 Here all named objects of a given type will be injected into the consumer object
 
 ```python
+from typing import Mapping
+
 class Subtype1(ReferencedObj):
     pass
 class Subtype2(ReferencedObj):
